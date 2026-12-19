@@ -6,7 +6,16 @@ Designed and developed by [Mohammad Muddasir](https://www.linkedin.com/in/muddas
 
 Tafseer Al-Furqan combines Quran reading, multilingual translations, Tafseer Ibn Kathir, audio recitations, word-by-word learning and contextual search in an Android application built using Kotlin and Jetpack Compose. The project demonstrates both **AI-enabled application architecture** and **AI-agent-assisted software engineering**, with automated Android build and release workflows.
 
-This public showcase documents the engineering design and product capabilities. Application source, installable APKs, bundled datasets, recordings and credentials are not included.
+> **Public portfolio & technical case study** — The underlying application repository is private. This showcase is publicly accessible and presents the product, Android architecture, agentic AI integration, five specialist development-agent roles and automated delivery design without exposing application source code, installable APKs, bundled datasets, recordings or credentials.
+
+| Engineering highlight | Approach |
+| --- | --- |
+| Mobile system design | Offline-first Android architecture, reactive Compose UI and local data synchronization |
+| Agentic AI | Typed Android AppFunctions and a local retrieval, intent-routing and memory workflow |
+| AI-assisted engineering | Five defined agent roles across workspace engineering, R&D, Quran verification, Hadith/Seerah and Tawheed |
+| Delivery | Automated quality checks, APK/AAB packaging and a conditional Google Play internal-track pipeline |
+
+**Availability:** Engineering showcase only; no public download or production release is claimed.
 
 ## Product capabilities
 
